@@ -1,16 +1,16 @@
 # 💫 Hi 👋, I'm Jawad Arshad
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Software Engineering Student || MERN Stack Developer || Tech Enthusiast from Pakistan**
 
 Email Me 👉 ✉️ **jawadarshad.dev@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+## 🚀 About Me
+
+I’m a **final-year Software Engineering student** with a growing passion for **web development and modern technologies**.  
+I'm currently learning the **MERN stack** and love turning ideas into real-world projects.  
+Always eager to grow, collaborate, and explore the world of software!
+!
+
+
 
 
 ## 🏆 GitHub Trophies
