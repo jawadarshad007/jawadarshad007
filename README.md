@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **jawadarshad.dev@gmail.com** For Collaboration/Project or 
 
 ## 🚀 About Me
 
-I’m a **final-year Software Engineering student** with a growing passion for **web development and modern technologies**.  
+I’m a **Fresh Software Engineering graduate (2026)** with a growing passion for **web development and modern technologies**.  
 I'm currently learning the **MERN stack** and love turning ideas into real-world projects.  
 Always eager to grow, collaborate, and explore the world of software!
 !
