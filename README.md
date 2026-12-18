@@ -135,31 +135,6 @@ const currentFocus = {
 
 </div>
 
----
-
-### `> activity.graph`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jawadarshad007&theme=react-dark&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-### `> let's.connect`
-
-<div align="center">
-
-<a href="https://github.com/jawadarshad007">
-  <img src="https://img.shields.io/badge/GitHub-jawadarshad007-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/jawadarshaddev/">
-  <img src="https://img.shields.io/badge/LinkedIn-Jawad%20Arshad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:jawadarshad.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-jawadarshad.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
 <br/><br/>
 
