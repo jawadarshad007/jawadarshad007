@@ -100,7 +100,7 @@ Currently, I'm strengthening my **MERN Stack** skills by building practical proj
 | --- | --- | --- |
 | **[Invesmal](https://invesmal-ah.onrender.com/)** | Student startup investor-connector platform built as a Final Year Project, with student, investor, mentor, and admin workflows. | `MERN` `MySQL` `Redis` `AI` |
 | **[Social Media Web App](https://github.com/jawadarshad007/social-media-webapp)** | A MERN social media application. Building features such as authentication, posts, likes, and user follow/unfollow functionality. | `MongoDB` `Express` `React` `Node.js` |
-| **Deskora** | A macOS-inspired interactive portfolio desktop with draggable-style windows and apps such as Notes, Terminal, Resume, and a music interface. | `React` `Redux` `GSAP` |
+| **[Deskora](https://deskora-umber.vercel.app/)** | A macOS-inspired interactive portfolio desktop with draggable-style windows and apps such as Notes, Terminal, Resume, and a music interface. | `React` `Redux` `GSAP` |
 | **Learning Management System** | A role-based learning platform with course creation, enrollment, protected routes, and student/instructor workflows. | `MERN` |
 
 ---
