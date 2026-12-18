@@ -122,7 +122,7 @@ const currentFocus = {
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jawadarshad007&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
-
+<br/>
 </div>
 
 <img src="https://komarev.com/ghpvc/?username=jawadarshad007&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile Views"/>
