@@ -125,13 +125,6 @@ const currentFocus = {
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jawadarshad007&theme=github_dark" width="48%" alt="Repositories Per Language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jawadarshad007&theme=github_dark" width="48%" alt="Most Commit Language"/>
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jawadarshad007&theme=github_dark" width="48%" alt="GitHub Stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jawadarshad007&theme=github_dark&utcOffset=5" width="48%" alt="Productive Time"/>
 
 </div>
 
@@ -142,8 +135,5 @@ const currentFocus = {
 
 <br/><br/>
 
-```text
-// learning, building, and turning ideas into applications.
-```
 
 </div>
