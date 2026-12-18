@@ -30,7 +30,7 @@ I enjoy building web applications and working across the stack — from creating
 
 Currently, I'm strengthening my **MERN Stack** skills by building practical projects and improving my problem-solving and software design abilities.
 
-> `Learn consistently. Build thoughtfully. Improve every day.`
+> `Consistency beats intensity — improving every single day.`
 
 ---
 
